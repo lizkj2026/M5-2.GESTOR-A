@@ -1,0 +1,6 @@
+{
+  "name": "Gestoría Automática - Validador de Trámites",
+  "description": "Sistema de automatización para gestorías que valida solicitudes de trámites, detecta casos sensibles y gestiona datos faltantes mediante IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
